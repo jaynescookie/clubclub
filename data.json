@@ -5652,30 +5652,30 @@
   {
    "id": 1449,
    "name": "Amy",
-   "date": "2026-12-11",
-   "course": "양주",
-   "score": 89
+   "date": "2026-12-12",
+   "course": "한성",
+   "score": 91
   },
   {
    "id": 1450,
-   "name": "골푸우",
-   "date": "2026-12-11",
-   "course": "양주",
-   "score": 97
+   "name": "woogy",
+   "date": "2026-12-12",
+   "course": "한성",
+   "score": 82
   },
   {
    "id": 1451,
-   "name": "마크",
-   "date": "2026-12-11",
-   "course": "양주",
-   "score": 93
+   "name": "1003",
+   "date": "2026-12-12",
+   "course": "한성",
+   "score": 83
   },
   {
    "id": 1452,
-   "name": "짱구",
-   "date": "2026-12-11",
-   "course": "양주",
-   "score": 102
+   "name": "조쉬",
+   "date": "2026-12-12",
+   "course": "한성",
+   "score": 85
   }
  ],
  "transfers": [
